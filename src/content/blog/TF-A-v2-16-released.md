@@ -92,16 +92,16 @@ TF-A v2.16 continues to broaden its platform coverage, reflecting the growing ad
 
 This release introduces support for the following platforms:
 
-| Vendor / Organisation | New platforms |
-| :--- | :--- |
-| Arm | BaseV2 and TC5 |
-| Altera | Agilex 3 and Agilex72 |
-| NXP | i.MX952 and Nodebox v3 |
-| Qualcomm | Shikra EVK, Arduino UNO Q and VENTUNO Q |
-| Texas Instruments | AM62L3 BeagleBadge |
-| Allwinner | A133 |
-| Rockchip | RV1126B |
-| Engicam | MicroGEA-STM32MP257D-RMM |
+| Vendor / Organisation | | New platforms |
+| :--- | :--- | :--- |
+| Arm | | BaseV2 and TC5 |
+| Altera | | Agilex 3 and Agilex72 |
+| NXP | | i.MX952 and Nodebox v3 |
+| Qualcomm | | Shikra EVK, Arduino UNO Q and VENTUNO Q |
+| Texas Instruments | | AM62L3 BeagleBadge |
+| Allwinner | | A133 |
+| Rockchip | | RV1126B |
+| Engicam | | MicroGEA-STM32MP257D-RMM |
 
 ### Enhancements to Existing Platforms
 
