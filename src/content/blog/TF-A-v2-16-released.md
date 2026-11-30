@@ -1,6 +1,6 @@
 ---
 author: bharath-subramanian
-title: Trusted Firmware-A v2.16 Released – Advancing Secure Firmware, Confidential Computing and Platform Enablement
+title: TF-A v2.16 Released – Advancing Secure Firmware, Confidential Computing and Platform Enablement
 date: 2026-11-30 09:00:00
 
 image: "../../assets/images/blog/mp1_avenger_tf_crop_1500x1500.png"
