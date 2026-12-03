@@ -16,6 +16,12 @@ Due to expected attendees from Asia, Europe and the Americas, the timeslot is ch
 **To receive an invite, please join the MBed TLS mailing list by [subcribing here](https://lists.trustedfirmware.org/mailman3/lists/mbed-tls.lists.trustedfirmware.org/)**
 
 ### Recording and slides of previous meetings
+
+- **Date:** Nov 30, 2026
+
+   - Agenda: **Community Activity, Major Activities & Release Timeline** - Janos Follath No Slides
+   - [Video Recording](https://linaro-org.zoom.us/rec/share/3BPI04e-K_mB28H2XzMcUgTLPnMbktmR2w_67udAjqAHqOnVBlgwxUCyU5oJ9FUz._437C6EXqSXNhJHD?startTime=1796033169000) Passcode: &c8+ZK8L 
+
 - **Date:** Nov 16, 2026
 
    - Agenda: **Community Activity, Major Activities & Release Timeline** - Janos Follath [Presentation here](/docs/MbedTLS_TechForum_2026-11-16.pdf)
