@@ -17,6 +17,11 @@ Due to expected attendees from Asia, Europe and the Americas, the timeslot is ch
 
 ### Recording and slides of previous meetings
 
+- **Date:** Dec 14, 2026
+
+   - Agenda: **Community Activity, Major Activities & Release Timeline** - Janos Follath [Presentation here](/docs/MbedTLS_TechForum_2026-12-14.pdf)
+   - [Video Recording](https://linaro-org.zoom.us/rec/share/7t70HMgP_eqqn9Ez2vFiWCj1kaFh8p0nIKI582txjrKh4S0DzjRUNVciVK0X8IA.NofjqvMCuHgLqdlJ?startTime=1797266106000) Passcode: srJqAs@0 
+
 - **Date:** Nov 30, 2026
 
    - Agenda: **Community Activity, Major Activities & Release Timeline** - Janos Follath No Slides
